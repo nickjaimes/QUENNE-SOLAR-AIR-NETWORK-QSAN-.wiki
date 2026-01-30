@@ -11,6 +11,13 @@
 
 ![Autonomy](https://img.shields.io/badge/Autonomy-Non--Autonomous%20by%20Doctrine-darkred.svg)
 
+![Doctrine](https://img.shields.io/badge/Doctrine-v1.0-blue.svg)
+![Status](https://img.shields.io/badge/Status-LOCKED-gold.svg)
+![Governance](https://img.shields.io/badge/Architecture-Governance--First-darkblue.svg)
+![Autonomy](https://img.shields.io/badge/Autonomy-Non--Autonomous%20by%20Doctrine-darkred.svg)
+![Authority](https://img.shields.io/badge/Authority-Human%20Required-purple.svg)
+![Institute](https://img.shields.io/badge/Issued%20by-QUENNE%20Research%20Institute-black.svg)
+
 🛰️ QSAN
 
 QUENNE Solar–Air Network
