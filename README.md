@@ -7,6 +7,8 @@
 ![Status](https://img.shields.io/badge/Status-LOCKED-gold.svg)
 ![Institute](https://img.shields.io/badge/Issued%20by-QUENNE%20Research%20Institute-black.svg)
 
+![Governance](https://img.shields.io/badge/Architecture-Governance--First-darkblue.svg)
+
 🛰️ QSAN
 
 QUENNE Solar–Air Network
