@@ -1,3 +1,6 @@
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bd95f5b1-c656-445f-8e58-7d2506327a02" />
+
 🛰️ QSAN
 
 QUENNE Solar–Air Network
