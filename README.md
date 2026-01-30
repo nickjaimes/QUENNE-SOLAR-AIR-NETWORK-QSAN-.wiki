@@ -9,6 +9,8 @@
 
 ![Governance](https://img.shields.io/badge/Architecture-Governance--First-darkblue.svg)
 
+![Autonomy](https://img.shields.io/badge/Autonomy-Non--Autonomous%20by%20Doctrine-darkred.svg)
+
 🛰️ QSAN
 
 QUENNE Solar–Air Network
