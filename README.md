@@ -1,15 +1,4 @@
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bd95f5b1-c656-445f-8e58-7d2506327a02" />
-
-![QSAN Banner](visuals/banners/qsan_readme_banner.png)
-
-![Doctrine](https://img.shields.io/badge/Doctrine-v1.0-blue.svg)
-![Status](https://img.shields.io/badge/Status-LOCKED-gold.svg)
-![Institute](https://img.shields.io/badge/Issued%20by-QUENNE%20Research%20Institute-black.svg)
-
-![Governance](https://img.shields.io/badge/Architecture-Governance--First-darkblue.svg)
-
-![Autonomy](https://img.shields.io/badge/Autonomy-Non--Autonomous%20by%20Doctrine-darkred.svg)
 
 ![Doctrine](https://img.shields.io/badge/Doctrine-v1.0-blue.svg)
 ![Status](https://img.shields.io/badge/Status-LOCKED-gold.svg)
